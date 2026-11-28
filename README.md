@@ -317,6 +317,16 @@ On Render's free plan outgoing email is blocked, so password-reset codes appear 
 - [Security review](docs/SECURITY.md)
 - Server translations (sw/es/it/de): see [`backend/locale/`](backend/locale/); after changing a string run `makemessages`, translate, then `compilemessages` and commit both `.po` and `.mo`
 
+## Timeline
+
+| Period | What we built | Commits |
+|---|---|---|
+| **Before the hackathon**<br>24–26 November | The foundations: the Django REST API and PostgreSQL database, the offline-first Android app, the React web app, moderation, the alumni mentorship network, community projects, five languages, and the AI assistant on a local model | 63 |
+| **During the 36-hour hackathon**<br>27 Nov 01:00 – 28 Nov 13:00 EAT | Password reset with a 6-digit code sent by real email (SMTP) on web and Android · the Gemma 3 12B model for better Kiswahili and a working "New chat" on both apps · the logo on the sign-in and sign-up pages · smoother search on Android · flags in the story and profile language pickers · this README with screenshots, the pitch deck and the video walkthroughs | 15 |
+| **After the deadline**<br>28 November, for the live demo | Backend on Render, web app on Vercel, image storage on Supabase and the AI assistant on Google Gemini's free tier · the Android APK as a GitHub release · a demo guide | 12 |
+
+The full history is in the [commit log](https://github.com/Fleur41/Kakuma-ResourceLink/commits/develop).
+
 ## What's next
 
 - **Partner-verified listings**, checked with organisations working in Kakuma
